@@ -1,0 +1,402 @@
+{
+  "audit": {
+    "n_rows": 10100,
+    "n_cols": 14,
+    "dtypes": {
+      "id_commande": "str",
+      "date_commande": "str",
+      "id_client": "str",
+      "ville": "str",
+      "categorie": "str",
+      "nom_produit": "str",
+      "prix_unitaire": "float64",
+      "quantite": "int64",
+      "remise": "float64",
+      "cout_livraison": "float64",
+      "methode_paiement": "str",
+      "canal_marketing": "str",
+      "cout_marketing": "float64",
+      "statut_commande": "str"
+    },
+    "missing_values": {
+      "id_commande": 0,
+      "date_commande": 0,
+      "id_client": 0,
+      "ville": 0,
+      "categorie": 0,
+      "nom_produit": 0,
+      "prix_unitaire": 0,
+      "quantite": 0,
+      "remise": 0,
+      "cout_livraison": 0,
+      "methode_paiement": 0,
+      "canal_marketing": 0,
+      "cout_marketing": 0,
+      "statut_commande": 0
+    },
+    "duplicate_rows_full": 100,
+    "duplicate_id_commande": 100,
+    "villes_brutes": [
+      "Abidjan",
+      "Brazzaville",
+      "Cotonou",
+      "Dakar",
+      "Douala",
+      "Kinshasa",
+      "Kinshassa",
+      "Libreville",
+      "Lomé"
+    ],
+    "categories_brutes": [
+      "Beauté",
+      "Maison",
+      "Mode",
+      "electronique",
+      "Électronique"
+    ],
+    "statuts_bruts": [
+      "Annulée",
+      "Livrée",
+      "retournée"
+    ],
+    "prix_negatifs": 632,
+    "remise_negative": 614,
+    "quantite_zero": 608,
+    "n_clients_uniques": 1772,
+    "n_commandes_uniques": 10000,
+    "date_min": "2025-07-01",
+    "date_max": "2025-12-31"
+  },
+  "cleaning_log": {
+    "doublons_supprimes": 100,
+    "commandes_quantite_nulle_supprimees": 600,
+    "lignes_finales": 9400
+  },
+  "kpis": {
+    "global": {
+      "ca_total": 2385987.0302999998,
+      "profit_net_total": 794518.0057999999,
+      "panier_moyen": 258.8680731582944,
+      "nb_commandes": 9400,
+      "taux_annulation": 0.01946808510638298,
+      "taux_retour": 0.08138297872340426
+    },
+    "par_categorie": [
+      {
+        "categorie": "Beauté",
+        "ca": 80799.3239,
+        "marge": 31323.584399999996,
+        "profit": 7911.304399999995,
+        "nb_commandes": 1726,
+        "taux_retour": 0.027872582480091012
+      },
+      {
+        "categorie": "Maison",
+        "ca": 360925.9885,
+        "marge": 139870.126,
+        "profit": 116301.65599999997,
+        "nb_commandes": 1758,
+        "taux_retour": 0.049471928849360754
+      },
+      {
+        "categorie": "Mode",
+        "ca": 188181.0961,
+        "marge": 63141.67609999999,
+        "profit": 25882.04609999999,
+        "nb_commandes": 2783,
+        "taux_retour": 0.07437433909058865
+      },
+      {
+        "categorie": "Électronique",
+        "ca": 1756080.6218,
+        "marge": 683801.1992999999,
+        "profit": 644422.9992999999,
+        "nb_commandes": 2950,
+        "taux_retour": 0.1383898868928809
+      }
+    ],
+    "evolution_mensuelle_categorie": [
+      {
+        "mois": "2025-07",
+        "categorie": "Beauté",
+        "chiffre_affaires": 13550.2115
+      },
+      {
+        "mois": "2025-07",
+        "categorie": "Maison",
+        "chiffre_affaires": 44340.2287
+      },
+      {
+        "mois": "2025-07",
+        "categorie": "Mode",
+        "chiffre_affaires": 34024.8831
+      },
+      {
+        "mois": "2025-07",
+        "categorie": "Électronique",
+        "chiffre_affaires": 284412.7565
+      },
+      {
+        "mois": "2025-08",
+        "categorie": "Beauté",
+        "chiffre_affaires": 13879.4051
+      },
+      {
+        "mois": "2025-08",
+        "categorie": "Maison",
+        "chiffre_affaires": 50015.4605
+      },
+      {
+        "mois": "2025-08",
+        "categorie": "Mode",
+        "chiffre_affaires": 33063.7249
+      },
+      {
+        "mois": "2025-08",
+        "categorie": "Électronique",
+        "chiffre_affaires": 315443.6215
+      },
+      {
+        "mois": "2025-09",
+        "categorie": "Beauté",
+        "chiffre_affaires": 11090.0421
+      },
+      {
+        "mois": "2025-09",
+        "categorie": "Maison",
+        "chiffre_affaires": 41703.6664
+      },
+      {
+        "mois": "2025-09",
+        "categorie": "Mode",
+        "chiffre_affaires": 34226.492
+      },
+      {
+        "mois": "2025-09",
+        "categorie": "Électronique",
+        "chiffre_affaires": 289138.4683
+      },
+      {
+        "mois": "2025-10",
+        "categorie": "Beauté",
+        "chiffre_affaires": 14834.4425
+      },
+      {
+        "mois": "2025-10",
+        "categorie": "Maison",
+        "chiffre_affaires": 44484.0728
+      },
+      {
+        "mois": "2025-10",
+        "categorie": "Mode",
+        "chiffre_affaires": 35672.811200000004
+      },
+      {
+        "mois": "2025-10",
+        "categorie": "Électronique",
+        "chiffre_affaires": 322328.6115
+      },
+      {
+        "mois": "2025-11",
+        "categorie": "Beauté",
+        "chiffre_affaires": 13082.1168
+      },
+      {
+        "mois": "2025-11",
+        "categorie": "Maison",
+        "chiffre_affaires": 83356.2383
+      },
+      {
+        "mois": "2025-11",
+        "categorie": "Mode",
+        "chiffre_affaires": 25005.8866
+      },
+      {
+        "mois": "2025-11",
+        "categorie": "Électronique",
+        "chiffre_affaires": 244131.5164
+      },
+      {
+        "mois": "2025-12",
+        "categorie": "Beauté",
+        "chiffre_affaires": 14363.1059
+      },
+      {
+        "mois": "2025-12",
+        "categorie": "Maison",
+        "chiffre_affaires": 97026.3218
+      },
+      {
+        "mois": "2025-12",
+        "categorie": "Mode",
+        "chiffre_affaires": 26187.2983
+      },
+      {
+        "mois": "2025-12",
+        "categorie": "Électronique",
+        "chiffre_affaires": 300625.6476
+      }
+    ],
+    "par_ville": [
+      {
+        "ville": "Abidjan",
+        "ca": 475957.1594,
+        "profit": 159284.60989999998,
+        "taux_annulation": 0.0
+      },
+      {
+        "ville": "Brazzaville",
+        "ca": 102303.8925,
+        "profit": 33323.68949999999,
+        "taux_annulation": 0.0
+      },
+      {
+        "ville": "Cotonou",
+        "ca": 151257.766,
+        "profit": 50181.502499999995,
+        "taux_annulation": 0.0
+      },
+      {
+        "ville": "Dakar",
+        "ca": 327922.6139,
+        "profit": 108625.31939999998,
+        "taux_annulation": 0.0
+      },
+      {
+        "ville": "Douala",
+        "ca": 319057.9162,
+        "profit": 107053.49319999998,
+        "taux_annulation": 0.12922173274596183
+      },
+      {
+        "ville": "Kinshasa",
+        "ca": 715718.4366,
+        "profit": 239149.50659999996,
+        "taux_annulation": 0.0025697503671071953
+      },
+      {
+        "ville": "Libreville",
+        "ca": 117693.0959,
+        "profit": 39439.14839999999,
+        "taux_annulation": 0.0
+      },
+      {
+        "ville": "Lomé",
+        "ca": 176076.14979999998,
+        "profit": 57460.73629999999,
+        "taux_annulation": 0.0
+      }
+    ],
+    "croissance_mensuelle_ville": [
+      {
+        "ville": "Abidjan",
+        "croissance_pct": 25.43513168494136
+      },
+      {
+        "ville": "Brazzaville",
+        "croissance_pct": 66.25589408048538
+      },
+      {
+        "ville": "Cotonou",
+        "croissance_pct": -7.9009765009171335
+      },
+      {
+        "ville": "Dakar",
+        "croissance_pct": -9.651098063424401
+      },
+      {
+        "ville": "Douala",
+        "croissance_pct": 85.41925688953316
+      },
+      {
+        "ville": "Kinshasa",
+        "croissance_pct": 17.949845418626765
+      },
+      {
+        "ville": "Libreville",
+        "croissance_pct": -48.56780136755151
+      },
+      {
+        "ville": "Lomé",
+        "croissance_pct": 8.245553080947277
+      }
+    ],
+    "par_canal": [
+      {
+        "canal_marketing": "Email",
+        "ca": 512086.865,
+        "cout_marketing": 2296.67,
+        "roi": 221.9692837891382,
+        "taux_retention": 0.9498416050686378
+      },
+      {
+        "canal_marketing": "Google Ads",
+        "ca": 632289.2274,
+        "cout_marketing": 12935.32,
+        "roi": 47.88083382552577,
+        "taux_retention": 0.9569577935645633
+      },
+      {
+        "canal_marketing": "Influenceur",
+        "ca": 334974.3723,
+        "cout_marketing": 15984.23,
+        "roi": 19.95655357186427,
+        "taux_retention": 0.9502967359050445
+      },
+      {
+        "canal_marketing": "Instagram Ads",
+        "ca": 906636.5656,
+        "cout_marketing": 37032.07,
+        "roi": 23.482470615334222,
+        "taux_retention": 0.949800796812749
+      }
+    ],
+    "clients": {
+      "nb_clients_total": 1747,
+      "pct_clients_recurrents": 0.7401259301659988,
+      "pareto_part_ca_top20pct_clients": 0.6422257219928525,
+      "top10": [
+        {
+          "id_client": "C0157",
+          "ca_total": 11553.7392
+        },
+        {
+          "id_client": "C0266",
+          "ca_total": 10673.226999999999
+        },
+        {
+          "id_client": "C0120",
+          "ca_total": 9276.8449
+        },
+        {
+          "id_client": "C0114",
+          "ca_total": 8915.4355
+        },
+        {
+          "id_client": "C0051",
+          "ca_total": 8824.399
+        },
+        {
+          "id_client": "C0003",
+          "ca_total": 8575.1465
+        },
+        {
+          "id_client": "C0067",
+          "ca_total": 8476.4071
+        },
+        {
+          "id_client": "C0364",
+          "ca_total": 8252.4673
+        },
+        {
+          "id_client": "C0379",
+          "ca_total": 8087.951
+        },
+        {
+          "id_client": "C0054",
+          "ca_total": 8086.615199999999
+        }
+      ]
+    }
+  }
+}
